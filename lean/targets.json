@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010408-AA2E-ErdosThreeDimensionalUnitDistanceUpperExponent",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "2ce2c6a6f64bb5a6ad9bd3745ba326b9922a9208fbe53ff64ae349c38e1d4a2c",
+      "source": {
+        "revision": "82d59889fc6b878d3ac0b761fe5c829e087e0f38",
+        "path": "README.md",
+        "sha256": "0582732ed2bedf6d53f9dfe75572c84b9ce3e9d076016b9ea015cbdb7af9dd3c",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed page 165, the “Perhaps” sentence immediately after inequality (2).",
+        "prior_credit": "Erdős stated the exponent as a conjectural upper bound in the three-dimensional case."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every $\\varepsilon>0$, does there exist an integer $N$ such that for all $n\\ge N$ the maximum satisfies $f_3(n)<n^{4/3+\\varepsilon}$?",
+          "title": "Erdős’s conjectured upper exponent for unit distances in three dimensions",
+          "value": "This fixes a precise upper exponent in dimension three, with a threshold for each positive exponent increment."
+        },
+        "zh": {
+          "statement": "对每个 $\\varepsilon>0$，是否存在整数 $N$，使每个 $n\\ge N$ 都满足 $f_3(n)<n^{4/3+\\varepsilon}$？",
+          "title": "Erdős 的三维单位距离数上界指数猜想",
+          "value": "本题将三维上界的指数固定为三分之四加任意正数，起始规模可随该正数变化。"
+        }
+      }
+    }
+  }
 }
